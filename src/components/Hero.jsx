@@ -8,6 +8,7 @@ const EASE = [0.16, 1, 0.3, 1];
 export default function Hero() {
   const [slideIdx, setSlideIdx] = useState(0);
   const [copied, setCopied] = useState(false);
+  const [touchStartX, setTouchStartX] = useState(null);
 
   const slides = profile.heroSlides;
   const activeSlide = slides[slideIdx];
@@ -63,7 +64,7 @@ export default function Hero() {
             </span>
           </p>
 
-          <h1 className="mt-5 font-display text-[2.35rem] font-bold leading-[1.06] tracking-[-0.035em] text-ink sm:text-[3.25rem] lg:text-[3.6rem]">
+          <h1 className="mt-5 font-display text-[clamp(1.95rem,5.2vw,3.55rem)] font-bold leading-[1.06] tracking-[-0.035em] text-ink">
             {profile.headline}
           </h1>
 
@@ -129,7 +130,17 @@ export default function Hero() {
           className="lg:col-span-6"
         >
           <div className="border border-rule bg-canvas p-3 sm:p-4">
-            <div className="relative aspect-[4/3] w-full overflow-hidden border border-rule bg-pane">
+            <div
+              className="relative aspect-[4/3] w-full touch-pan-y overflow-hidden border border-rule bg-pane"
+              onTouchStart={(e) => setTouchStartX(e.touches[0].clientX)}
+              onTouchEnd={(e) => {
+                if (touchStartX === null) return;
+                const diff = e.changedTouches[0].clientX - touchStartX;
+                if (diff > 40) prevSlide();
+                else if (diff < -40) nextSlide();
+                setTouchStartX(null);
+              }}
+            >
               <AnimatePresence mode="wait">
                 <motion.img
                   key={activeSlide.src}

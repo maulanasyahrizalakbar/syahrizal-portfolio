@@ -98,7 +98,7 @@ export default function SocialMediaStrategySection() {
           >
             {/* BEFORE */}
             <div className="border border-rule bg-canvas p-5 sm:p-6">
-              <div className="flex items-center justify-between border-b border-rule pb-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-3">
                 <span className="text-xs font-semibold uppercase tracking-wider text-muted">
                   Before - Sebelum Sistem Visual
                 </span>
@@ -106,7 +106,7 @@ export default function SocialMediaStrategySection() {
               </div>
 
               <div className="mt-5 grid gap-5 sm:grid-cols-12 sm:items-start">
-                <div className="overflow-hidden border border-rule bg-pane sm:col-span-6">
+                <div className="mx-auto w-full max-w-[300px] overflow-hidden border border-rule bg-pane sm:col-span-6 sm:max-w-none">
                   <img
                     src={activeCase.beforeImg}
                     alt={`${activeCase.name} Instagram feed sebelum di-handle`}
@@ -126,7 +126,7 @@ export default function SocialMediaStrategySection() {
 
             {/* AFTER */}
             <div className="border border-ink bg-canvas p-5 sm:p-6">
-              <div className="flex items-center justify-between border-b border-rule pb-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-3">
                 <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ink">
                   <span className="h-2 w-2 bg-emeraldDot" aria-hidden="true" />
                   After - Sesudah Di-handle
@@ -135,7 +135,7 @@ export default function SocialMediaStrategySection() {
               </div>
 
               <div className="mt-5 grid gap-5 sm:grid-cols-12 sm:items-start">
-                <div className="overflow-hidden border border-rule bg-pane sm:col-span-6">
+                <div className="mx-auto w-full max-w-[300px] overflow-hidden border border-rule bg-pane sm:col-span-6 sm:max-w-none">
                   <img
                     src={activeCase.afterImg}
                     alt={`${activeCase.name} Instagram feed sesudah di-handle`}

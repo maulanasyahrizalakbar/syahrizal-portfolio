@@ -37,10 +37,15 @@ export default function TravelMarketingSection() {
             </p>
           </div>
 
-          <div className="grid grid-cols-3 gap-4 sm:gap-6 lg:col-span-6">
-            {travelFlagship.stats.map((s) => (
-              <div key={s.label} className="border border-rule bg-pane p-4 sm:p-5">
-                <p className="font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+          <div className="grid grid-cols-2 gap-3 min-[460px]:grid-cols-3 sm:gap-6 lg:col-span-6">
+            {travelFlagship.stats.map((s, idx) => (
+              <div
+                key={s.label}
+                className={`border border-rule bg-pane p-4 sm:p-5 ${
+                  idx === 2 ? 'col-span-2 min-[460px]:col-span-1' : ''
+                }`}
+              >
+                <p className="font-display text-2xl font-bold tracking-tight text-ink sm:text-4xl">
                   {s.value}
                 </p>
                 <p className="mt-1.5 text-xs leading-snug text-muted">{s.label}</p>
@@ -50,8 +55,8 @@ export default function TravelMarketingSection() {
         </div>
 
         {/* Three Honest Scope Blocks: Tourism Board (End-to-End), Airlines (Travel Fair), Inbound (Monas) */}
-        <div className="grid gap-8 border-b border-rule py-10 lg:grid-cols-3">
-          <div className="lg:border-r lg:border-rule lg:pr-8">
+        <div className="grid gap-8 border-b border-rule py-10 md:grid-cols-2 lg:grid-cols-3">
+          <div className="md:border-r md:border-rule md:pr-8">
             <h3 className="font-display text-base font-semibold text-ink">
               {travelFlagship.tourismScope.heading}
             </h3>

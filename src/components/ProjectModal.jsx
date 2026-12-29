@@ -6,6 +6,7 @@ const EASE = [0.16, 1, 0.3, 1];
 
 export default function ProjectModal({ project, onClose }) {
   const [lightboxIndex, setLightboxIndex] = useState(null);
+  const [touchStartX, setTouchStartX] = useState(null);
   const gallery = project?.gallery || [];
 
   useEffect(() => {
@@ -253,7 +254,15 @@ export default function ProjectModal({ project, onClose }) {
 
                 <div
                   onClick={(e) => e.stopPropagation()}
-                  className="flex max-h-[82vh] max-w-5xl flex-col items-center"
+                  onTouchStart={(e) => setTouchStartX(e.touches[0].clientX)}
+                  onTouchEnd={(e) => {
+                    if (touchStartX === null || gallery.length <= 1) return;
+                    const diff = e.changedTouches[0].clientX - touchStartX;
+                    if (diff > 40) setLightboxIndex((p) => (p - 1 + gallery.length) % gallery.length);
+                    else if (diff < -40) setLightboxIndex((p) => (p + 1) % gallery.length);
+                    setTouchStartX(null);
+                  }}
+                  className="flex max-h-[82vh] max-w-5xl touch-pan-y flex-col items-center"
                 >
                   {activeSlide.type === 'video' ? (
                     <video
