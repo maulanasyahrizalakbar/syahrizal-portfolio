@@ -49,13 +49,13 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
+      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
         {/* Left: Hook, Metrics & Email Actions */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: EASE }}
-          className="lg:col-span-6"
+          className="min-w-0 lg:col-span-6"
         >
           <p className="inline-flex items-center gap-2 text-xs font-medium text-muted">
             <span className="h-1.5 w-1.5 shrink-0 bg-emeraldDot" aria-hidden="true" />
@@ -127,7 +127,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.08, ease: EASE }}
-          className="lg:col-span-6"
+          className="min-w-0 lg:col-span-6"
         >
           <div className="border border-rule bg-canvas p-3 sm:p-4">
             <div

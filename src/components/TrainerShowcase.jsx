@@ -150,28 +150,29 @@ export default function TrainerShowcase() {
                 <div className="flex flex-col justify-between border border-rule bg-canvas p-6">
                   <div>
                     <p className="text-[11px] font-medium uppercase tracking-wider text-muted">
-                      Ringkasan Sesi
+                      Detail Kegiatan
                     </p>
                     <h4 className="mt-2 font-display text-lg font-semibold text-ink">
                       {activeEvent.subtitle}
                     </h4>
-                    <p className="mt-3 text-sm leading-[1.75] text-muted">
-                      {activeEvent.summary}
-                    </p>
                   </div>
 
-                  <dl className="mt-6 space-y-2.5 border-t border-rule pt-4 text-xs">
+                  <dl className="mt-6 space-y-3 border-t border-rule pt-4 text-xs">
                     <div className="flex justify-between gap-4">
                       <dt className="text-muted">Peran</dt>
-                      <dd className="font-medium text-ink">{activeEvent.role}</dd>
+                      <dd className="text-right font-medium text-ink">{activeEvent.role}</dd>
                     </div>
                     <div className="flex justify-between gap-4">
                       <dt className="text-muted">Lokasi</dt>
-                      <dd className="font-medium text-ink">{activeEvent.location}</dd>
+                      <dd className="text-right font-medium text-ink">{activeEvent.location}</dd>
                     </div>
                     <div className="flex justify-between gap-4">
                       <dt className="text-muted">Waktu</dt>
-                      <dd className="font-medium text-ink">{activeEvent.date}</dd>
+                      <dd className="text-right font-medium text-ink">{activeEvent.date}</dd>
+                    </div>
+                    <div className="flex justify-between gap-4">
+                      <dt className="text-muted">Format</dt>
+                      <dd className="text-right font-medium text-ink">Kelas &amp; Sesi Tanya Jawab</dd>
                     </div>
                   </dl>
                 </div>
