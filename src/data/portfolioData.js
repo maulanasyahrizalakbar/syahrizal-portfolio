@@ -127,7 +127,7 @@ export const travelFlagship = {
   eyebrow: 'Flagship · Creative Marketing',
   title: 'Kampanye Pariwisata Internasional',
   subtitle:
-    'Kolaborasi kampanye destinasi internasional bersama Monas Tours & Travel untuk pasar traveler Indonesia.',
+    'Kampanye promosi destinasi wisata internasional bersama Monas Tours & Travel untuk traveler Indonesia.',
   stats: [
     { value: '02', label: 'Tourism Boards (Australia & Hong Kong)' },
     { value: '400+', label: 'Peserta Inbound Malaysia' },
@@ -203,12 +203,12 @@ export const socialStrategy = {
   eyebrow: 'Social Media Strategy · Konsep hingga Tayang',
   heading: 'Menata Sistem Visual & Konten hingga Produksi Tuntas',
   description:
-    'Bertindak sebagai perancang konsep dan pengarah produksi: mulai dari brainstorming bersama klien yang belum memiliki panduan visual baku, merumuskan identitas warna dan style konten, mengarahkan tim produksi, hingga koordinasi dan reporting rutin.',
+    'Memimpin proses dari konsep hingga produksi: brainstorming bersama klien, menentukan warna dan gaya visual, mengarahkan tim produksi, hingga reporting rutin.',
   steps: [
     {
       num: '01',
       title: 'Brainstorming & Audit',
-      desc: 'Memetakan kebutuhan brand awareness, karakter audiens, dan posisi brand bersama klien.',
+      desc: 'Menggali target pasar, kebutuhan brand awareness, dan karakter audiens bersama klien.',
     },
     {
       num: '02',
@@ -240,7 +240,7 @@ export const socialStrategy = {
       afterPoints: [
         'Color identity biru-putih klinis yang bersih, konsisten, dan mudah dipercaya.',
         'Setiap unggahan memakai sistem logo bar atas & kontak layanan di bawah.',
-        'Arsitektur pilar konten tertata rapi: edukasi dokter (Reels), carousel gejala medis, dan alur layanan MCU.',
+        'Pembagian pilar konten jelas: edukasi dokter (Reels), carousel gejala medis, dan alur layanan MCU.',
       ],
     },
     {
