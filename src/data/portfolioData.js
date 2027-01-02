@@ -359,7 +359,7 @@ export const trainingShowcase = {
         {
           type: 'image',
           src: './assets/trainer/surabaya-fyep-group.jpg',
-          caption: 'Foto bersama peserta program Futuremakers (FYEP) - bagian dari total 50 siswa naungan proyek Ioda Academy.',
+          caption: 'Foto bersama peserta program Futuremakers (FYEP) di Disnaker Surabaya.',
         },
         {
           type: 'image',
