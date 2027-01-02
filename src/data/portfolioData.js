@@ -368,8 +368,8 @@ export const trainingShowcase = {
         },
         {
           type: 'image',
-          src: './assets/trainer/imarks-class-fyp-60.jpg',
-          caption: 'Sesi materi "Kenapa Harus FYP?" dan pengaruh konten terhadap keputusan pembelian.',
+          src: './assets/trainer/surabaya-fyep-kolaborasi.jpg',
+          caption: 'Pertunjukan Karya dan Kelulusan Future Innovators Bootcamp bersama Plan Indonesia & Ioda Academy.',
         },
       ],
     },
