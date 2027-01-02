@@ -22,8 +22,8 @@ export default function PortfolioGrid({ onSelectProject }) {
   }, []);
 
   return (
-    <section id="work" className="scroll-mt-16 overflow-x-clip border-b border-rule bg-canvas">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+    <section id="work" className="scroll-mt-16 overflow-x-clip border-b border-rule/60 bg-canvas">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink sm:text-4xl">

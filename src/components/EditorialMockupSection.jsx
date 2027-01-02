@@ -4,9 +4,9 @@ export default function EditorialMockupSection() {
   return (
     <section
       id="editorial-mockup"
-      className="scroll-mt-16 border-b border-rule bg-canvas"
+      className="scroll-mt-16 border-b border-rule/60 bg-canvas"
     >
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="max-w-2xl">
           <p className="text-xs font-medium text-muted">
             Editorial Preview · Annual Report
@@ -34,10 +34,10 @@ export default function EditorialMockupSection() {
                 {/* Left Page */}
                 <div className="flex flex-col justify-between border-b border-rule p-6 sm:p-8 lg:border-b-0 lg:border-r">
                   <div>
-                    <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted">
+                    <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
                       {item.edition}
                     </p>
-                    <h3 className="mt-4 font-display text-2xl font-bold leading-tight tracking-[-0.025em] text-ink">
+                    <h3 className="mt-3 font-display text-xl font-bold leading-snug tracking-[-0.02em] text-ink">
                       {item.headline}
                     </h3>
                     <p className="mt-3 text-sm leading-relaxed text-muted">{item.body}</p>
@@ -61,7 +61,7 @@ export default function EditorialMockupSection() {
                       />
                     </div>
                     <figcaption
-                      className={`mt-2 text-[11px] text-muted ${
+                      className={`mt-2 text-xs text-muted ${
                         item.leftPhoto.includes('direksi-01') ? 'text-center' : ''
                       }`}
                     >
@@ -81,12 +81,12 @@ export default function EditorialMockupSection() {
                         className="h-full w-full object-cover"
                       />
                     </div>
-                    <figcaption className="mt-2 text-[11px] text-muted">
+                    <figcaption className="mt-2 text-xs text-muted">
                       {item.captionRight}
                     </figcaption>
                   </figure>
 
-                  <div className="mt-8 flex items-center justify-between border-t border-rule pt-4 text-[11px] text-muted">
+                  <div className="mt-8 flex items-center justify-between border-t border-rule pt-4 text-xs text-muted">
                     <span>Fotografi asli oleh Syahrizal AM</span>
                     <span>{item.year}</span>
                   </div>

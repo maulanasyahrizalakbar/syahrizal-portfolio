@@ -23,9 +23,9 @@ export default function SocialMediaStrategySection() {
   return (
     <section
       id="social-strategy"
-      className="scroll-mt-16 border-b border-rule bg-pane"
+      className="scroll-mt-16 border-b border-rule/60 bg-pane"
     >
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         {/* Header */}
         <div className="max-w-2xl">
           <p className="text-xs font-medium text-muted">{socialStrategy.eyebrow}</p>
@@ -40,7 +40,7 @@ export default function SocialMediaStrategySection() {
         {/* 4-Step End-to-End Concept Process */}
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {socialStrategy.steps.map((step) => (
-            <div key={step.num} className="border border-rule bg-canvas p-5">
+            <div key={step.num} className="border border-rule/75 bg-canvas p-5">
               <p className="text-xs font-semibold text-muted tabular-nums">{step.num}</p>
               <h3 className="mt-2 font-display text-base font-semibold text-ink">
                 {step.title}

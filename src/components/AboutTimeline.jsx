@@ -5,8 +5,8 @@ const EASE = [0.16, 1, 0.3, 1];
 
 export default function AboutTimeline() {
   return (
-    <section id="experience" className="scroll-mt-16 border-b border-rule bg-pane">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+    <section id="experience" className="scroll-mt-16 border-b border-rule/60 bg-pane">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-ink sm:text-4xl">
           Pengalaman
         </h2>
@@ -44,7 +44,7 @@ export default function AboutTimeline() {
         </div>
 
         {/* Certifications */}
-        <div className="mt-14">
+        <div className="mt-10">
           <h3 className="text-xs font-medium text-muted">Sertifikasi</h3>
           <div className="mt-4 grid gap-6 sm:grid-cols-3">
             {profile.certifications.map((cert) => (

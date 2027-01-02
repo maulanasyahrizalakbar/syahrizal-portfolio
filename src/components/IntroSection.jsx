@@ -5,8 +5,8 @@ const EASE = [0.16, 1, 0.3, 1];
 
 export default function IntroSection() {
   return (
-    <section id="about" className="scroll-mt-16 border-b border-rule bg-canvas">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+    <section id="about" className="scroll-mt-16 border-b border-rule/60 bg-canvas">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}

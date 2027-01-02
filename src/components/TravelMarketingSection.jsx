@@ -22,9 +22,9 @@ export default function TravelMarketingSection() {
   return (
     <section
       id="travel-marketing"
-      className="scroll-mt-16 border-b border-rule bg-canvas"
+      className="scroll-mt-16 border-b border-rule/60 bg-canvas"
     >
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         {/* Big Header + Giant Metrics */}
         <div className="grid gap-10 border-b border-rule pb-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
@@ -41,7 +41,7 @@ export default function TravelMarketingSection() {
             {travelFlagship.stats.map((s, idx) => (
               <div
                 key={s.label}
-                className={`border border-rule bg-pane p-4 sm:p-5 ${
+                className={`border border-rule/75 bg-pane p-4 sm:p-5 ${
                   idx === 2 ? 'col-span-2 min-[460px]:col-span-1' : ''
                 }`}
               >

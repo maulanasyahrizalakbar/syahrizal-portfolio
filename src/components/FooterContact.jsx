@@ -17,7 +17,7 @@ export default function FooterContact() {
 
   return (
     <footer id="contact" className="scroll-mt-16 bg-ink text-white">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <h2 className="font-display text-3xl font-semibold leading-[1.12] tracking-[-0.03em] text-white sm:text-4xl">
@@ -52,7 +52,7 @@ export default function FooterContact() {
                   type="button"
                   onClick={handleCopyEmail}
                   aria-label="Salin alamat email"
-                  className="inline-flex w-fit shrink-0 items-center gap-1.5 border border-white/25 px-2.5 py-1 text-xs text-white/85 hover:border-white"
+                  className="inline-flex w-fit shrink-0 items-center gap-1.5 border border-white/25 px-3 py-1.5 text-xs text-white/85 transition-colors hover:border-white"
                 >
                   {copied ? (
                     <>
@@ -76,7 +76,7 @@ export default function FooterContact() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col items-start justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/50 sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/50 sm:flex-row sm:items-center">
           <p>
             © {new Date().getFullYear()} {profile.fullName}
           </p>

@@ -23,8 +23,8 @@ export default function TrainerShowcase() {
   }, []);
 
   return (
-    <section id="training" className="scroll-mt-16 border-b border-rule bg-pane">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+    <section id="training" className="scroll-mt-16 border-b border-rule/60 bg-pane">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="max-w-xl">
           <p className="text-xs font-medium text-muted">{trainingShowcase.eyebrow}</p>
           <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] text-ink sm:text-4xl">
@@ -149,7 +149,7 @@ export default function TrainerShowcase() {
               {activeEvent.media.length === 1 && (
                 <div className="flex flex-col justify-between border border-rule bg-canvas p-6">
                   <div>
-                    <p className="text-[11px] font-medium uppercase tracking-wider text-muted">
+                    <p className="text-xs font-medium uppercase tracking-wider text-muted">
                       Detail Kegiatan
                     </p>
                     <h4 className="mt-2 font-display text-lg font-semibold text-ink">

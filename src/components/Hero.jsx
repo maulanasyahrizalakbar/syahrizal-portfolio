@@ -49,7 +49,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
+      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20">
         {/* Left: Hook, Metrics & Email Actions */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -79,7 +79,7 @@ export default function Hero() {
                 <p className="font-display text-xl font-bold tracking-tight text-ink sm:text-2xl">
                   {m.value}
                 </p>
-                <p className="mt-0.5 text-[11px] leading-snug text-muted">{m.label}</p>
+                <p className="mt-0.5 text-xs leading-snug text-muted">{m.label}</p>
               </div>
             ))}
           </div>
@@ -167,7 +167,7 @@ export default function Hero() {
                   transition={{ duration: 0.2, ease: EASE }}
                   className="min-w-0"
                 >
-                  <p className="text-[11px] font-medium text-muted">{activeSlide.tag}</p>
+                  <p className="text-xs font-medium text-muted">{activeSlide.tag}</p>
                   <p className="mt-0.5 truncate font-display text-base font-semibold text-ink">
                     {activeSlide.title}
                   </p>

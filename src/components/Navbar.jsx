@@ -9,7 +9,7 @@ const navLinks = [
   { label: 'Sosmed', href: '#social-strategy' },
   { label: 'Mengajar', href: '#training' },
   { label: 'Tentang', href: '#about' },
-  { label: 'Kontak', href: '#contact' },
+  { label: 'Pengalaman', href: '#experience' },
 ];
 
 export default function Navbar() {
@@ -43,12 +43,12 @@ export default function Navbar() {
           {profile.brandName}
         </a>
 
-        <nav aria-label="Navigasi utama" className="hidden items-center gap-7 md:flex">
+        <nav aria-label="Navigasi utama" className="hidden items-center gap-5 md:flex lg:gap-7">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted transition-colors hover:text-ink"
+              className="text-[13px] text-muted transition-colors hover:text-ink lg:text-sm"
             >
               {link.label}
             </a>
@@ -70,7 +70,7 @@ export default function Navbar() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? 'Tutup menu' : 'Buka menu'}
-          className="inline-flex h-9 w-9 items-center justify-center border border-rule bg-canvas text-ink md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center border border-rule bg-canvas text-ink md:hidden"
         >
           {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
         </button>
