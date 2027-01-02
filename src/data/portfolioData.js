@@ -9,7 +9,7 @@ export const profile = {
   availability: 'Terbuka untuk Full-time, Remote/Hybrid, Project & Workshop',
   headline: 'Creative Marketing & Visual Strategist.',
   subheadline:
-    'Mengelola strategi pemasaran dari perencanaan RAB, perancangan sistem visual, produksi konten, hingga koordinasi tim dan reporting.',
+    'Merancang strategi kampanye, anggaran (RAB), dan sistem visual hingga koordinasi tim & reporting.',
   portrait: './assets/pptx/syahrizal-studio-hero.jpg',
   portraitAlt: 'Potret Syahrizal Akbar Maulana',
   ctaPrimary: {
@@ -63,8 +63,7 @@ export const profile = {
   about: {
     heading: 'Tentang Saya',
     paragraphs: [
-      'Saya Syahrizal Akbar Maulana. Pengalaman langsung di produksi visual sejak 2017 membuat saya lebih akurat dalam menyusun anggaran, memberi brief ke tim kreatif, dan menjaga keselarasan antara rencana dan eksekusi di lapangan.',
-      'Pada 2023–2025 saya memimpin tim kreatif berisi 10 orang di PT Fortuna Imarks Trans untuk 20+ proyek UMKM dan instansi kesehatan. Berlanjut pada 2025–2026 di Monas Tours & Travel menangani kampanye pariwisata internasional, travel fair maskapai, serta program inbound 400+ tamu Malaysia, sebelum kini juga aktif mengajar di Ioda Academy bersama Yayasan Plan Indonesia.',
+      'Saya Syahrizal Akbar Maulana. Berawal dari fotografi komersial sejak 2017, saya terbiasa menggabungkan perencanaan anggaran, arahan sistem visual, dan koordinasi tim produksi agar strategi pemasaran berjalan rapi dari konsep hingga eksekusi lapangan.',
     ],
     highlights: [
       { value: '20+', label: 'Proyek klien dikelola' },
@@ -137,19 +136,19 @@ export const travelFlagship = {
   tourismScope: {
     heading: 'Tourism Australia & Hong Kong Tourism Board - Perencanaan hingga Tayang',
     description:
-      'Sebagai bagian dari tim Monas Tours & Travel, terlibat mulai dari penyusunan Rencana Anggaran Biaya (RAB), pemilihan kanal promosi digital dan offline, produksi materi kampanye, hingga adaptasi pattern dan brand guideline resmi dari Tourism Australia maupun Hong Kong Tourism Board.',
+      'Bagian dari tim Monas Tours & Travel dalam menyusun RAB kampanye, memilih kanal promosi digital dan offline, memproduksi materi, serta mengadaptasi brand guideline resmi.',
     tags: ['Penyusunan RAB', 'Pemilihan Kanal', 'Adaptasi Guideline Resmi', 'Materi Digital & OOH'],
   },
   airlineScope: {
     heading: 'Mitra Maskapai (Travel Fair) - Cathay Pacific & Singapore Airlines',
     description:
-      'Sebagai bagian dari tim Monas Tours & Travel, terlibat dalam koordinasi kebutuhan pra-event hingga hari-H travel fair bersama mitra maskapai, sekaligus bertugas sebagai dokumentator selama acara berlangsung.',
+      'Bagian dari tim Monas dalam koordinasi pra-event hingga hari-H travel fair bersama Cathay Pacific & SQ, sekaligus bertugas sebagai dokumentator acara.',
     partners: ['Cathay Pacific', 'Singapore Airlines (SQ)'],
   },
   inboundScope: {
     heading: 'Program Inbound Malaysia - Monas Tours & Travel',
     description:
-      'Proyek langsung Monas Tours & Travel menangani 400+ peserta wisata asal Malaysia. Berperan sebagai runner operasional lapangan, mengelola kebutuhan merchandising peserta, serta memproduksi foto, video, dan konten turunannya selama program.',
+      'Proyek langsung Monas untuk 400+ peserta wisata Malaysia: runner operasional lapangan, kebutuhan merchandising peserta, serta produksi foto-video dan turunannya.',
     tags: ['400+ Peserta', 'Runner Lapangan', 'Merchandising', 'Foto-Video & Turunannya'],
   },
   groups: [
@@ -489,7 +488,7 @@ export const projects = [
       },
     ],
     summary:
-      'Membangun identitas visual klinis, konsep edukasi medis, pengarahan tim produksi, dan reporting konten RS Airlangga Jombang.',
+      'Sistem visual klinis, pilar edukasi medis, dan arahan produksi konten Instagram.',
     objective:
       'Menyatukan tampilan feed yang sebelumnya beragam menjadi sistem konten medis yang konsisten, tepercaya, dan mudah dibaca pasien.',
     deliverables: [
@@ -545,7 +544,7 @@ export const projects = [
       },
     ],
     summary:
-      'Penyusunan sistem visual, konsep konten komunitas peternak & literasi syariah, pengarahan produksi, dan reporting KAN Jabung.',
+      'Identitas visual seragam, konsep dokumenter peternak, dan literasi koperasi syariah.',
     objective:
       'Membangun identitas visual yang seragam dan memperkuat komunikasi digital koperasi serta unit BPRS Al-Hijrah.',
     deliverables: [
@@ -598,7 +597,7 @@ export const projects = [
       },
     ],
     summary:
-      'Sesi foto studio profil pimpinan (3 portrait) dan dokumentasi Hari Jadi ke-48 Dana Pensiun Pegawai BPD Jatim (3 landscape).',
+      'Potret studio jajaran pimpinan (3 portrait) dan liputan HUT ke-48 (3 landscape).',
     objective:
       'Menghadirkan pencahayaan studio yang seragam untuk profil jajaran pimpinan sekaligus merekam momen seremoni Hari Jadi ke-48 secara natural.',
     deliverables: [
@@ -651,7 +650,7 @@ export const projects = [
       },
     ],
     summary:
-      'Fotografi editorial lapangan kemitraan UMKM (jamur, kayu, konveksi, pangan, distribusi) untuk Annual Report Bank UMKM Jawa Timur.',
+      'Fotografi dokumenter lapangan mitra UMKM lintas sektor untuk Laporan Tahunan.',
     objective:
       'Mengambil foto dokumenter lapangan di lokasi kerja mitra agar pelaku UMKM tetap tampil natural untuk kebutuhan halaman Laporan Tahunan.',
     deliverables: [
@@ -704,7 +703,7 @@ export const projects = [
       },
     ],
     summary:
-      'Dokumentasi peluncuran dan sosialisasi aplikasi UMKM Go bersama tim Bank UMKM Jawa Timur di berbagai lokasi mitra.',
+      'Liputan peluncuran dan demo fitur aplikasi UMKM Go bersama pelaku usaha.',
     objective:
       'Menangkap interaksi nyata petugas dan pelaku UMKM saat mendemokan fitur aplikasi di toko, warung, dan sentra produksi.',
     deliverables: [
@@ -757,7 +756,7 @@ export const projects = [
       },
     ],
     summary:
-      'Dokumentasi Upacara Peringatan HUT Kemerdekaan RI di lingkungan Bank Jatim Cabang Rajawali, Surabaya.',
+      'Dokumentasi rangkaian upacara 17 Agustus di Bank Jatim Cabang Rajawali, Surabaya.',
     objective:
       'Merekam rangkaian upacara dan keterlibatan pegawai secara utuh dengan kurasi cepat di hari-H untuk kebutuhan publikasi internal.',
     deliverables: [
@@ -773,10 +772,10 @@ export const projects = [
 export const timeline = [
   {
     period: '2026 – Sekarang',
-    role: 'Trainer',
+    role: 'Trainer (Paruh Waktu / Kelas)',
     company: 'Ioda Academy',
     description:
-      'Menyusun kurikulum dan mengajar social media marketing bagi 25 peserta lintas usia dalam kolaborasi bersama Yayasan Plan Indonesia.',
+      'Menyusun kurikulum dan mengajar social media marketing bagi 25 peserta lintas usia bersama Yayasan Plan Indonesia.',
     current: true,
   },
   {
@@ -784,7 +783,7 @@ export const timeline = [
     role: 'Creative Marketing Executive',
     company: 'Monas Tours & Travel',
     description:
-      'Sebagai bagian dari tim Monas Tours & Travel, menangani kampanye digital Tourism Australia & HKTB (RAB, kanal, materi promo, dan adaptasi guideline) serta koordinasi pra-acara travel fair mitra maskapai (Cathay Pacific & SQ). Selain itu, mendukung operasional lapangan (runner), merchandising, dan produksi foto-video untuk 400+ peserta inbound Malaysia.',
+      'Bagian dari tim Monas menangani kampanye Tourism Australia & HKTB (RAB, kanal, materi, guideline), koordinasi & dokumentasi travel fair (Cathay & SQ), serta operasional dan foto-video 400+ tamu inbound Malaysia.',
     current: false,
   },
   {
