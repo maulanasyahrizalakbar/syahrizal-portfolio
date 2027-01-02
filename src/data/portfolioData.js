@@ -75,6 +75,7 @@ export const profile = {
       institution: 'Institut Teknologi Telkom Surabaya',
       degree: 'S1 Sistem Informasi - IPK 3,61',
       period: '2018 – 2022',
+      scholarship: 'Penerima Beasiswa Yayasan Pendidikan Telkom (2018–2022)',
     },
     tools: ['Adobe Family', 'CapCut', 'Canva', 'Google Workspace'],
     languages: ['Bahasa Indonesia', 'English (Intermediate)'],

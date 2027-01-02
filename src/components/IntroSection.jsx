@@ -60,6 +60,11 @@ export default function IntroSection() {
                 <p className="text-xs text-muted">
                   {profile.about.education.degree} ({profile.about.education.period})
                 </p>
+                {profile.about.education.scholarship && (
+                  <p className="mt-1 text-xs font-medium text-ink/80">
+                    {profile.about.education.scholarship}
+                  </p>
+                )}
               </div>
               <div>
                 <p className="text-xs text-muted">Tools</p>
