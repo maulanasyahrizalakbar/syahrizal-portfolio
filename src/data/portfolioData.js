@@ -55,7 +55,7 @@ export const profile = {
       id: 'slide-training',
       tag: 'Trainer & Public Speaking',
       title: 'Futuremakers (FYEP) - Plan Indonesia',
-      subtitle: 'Fasilitasi kelas social media marketing inklusif bagi 25 peserta',
+      subtitle: 'Fasilitasi kelas social media marketing bagi 50 siswa dari berbagai daerah & latar belakang',
       src: './assets/trainer/surabaya-fyep-group.jpg',
       posterFrame: false,
     },
@@ -349,7 +349,7 @@ export const trainingShowcase = {
       date: '2026',
       role: 'Trainer - Ioda Academy',
       summary:
-        'Menyusun kurikulum dan mengajar 25 peserta lintas usia mengenai social media marketing inklusif serta alur kampanye organik dan berbayar.',
+        'Menyusun kurikulum dan mendampingi total 50 siswa dari berbagai daerah dan latar belakang mengenai social media marketing inklusif serta alur kampanye organik dan berbayar.',
       media: [
         {
           type: 'image',
@@ -359,7 +359,7 @@ export const trainingShowcase = {
         {
           type: 'image',
           src: './assets/trainer/surabaya-fyep-group.jpg',
-          caption: 'Foto bersama 25 peserta program Futuremakers (FYEP).',
+          caption: 'Foto bersama peserta program Futuremakers (FYEP) - bagian dari total 50 siswa naungan proyek Ioda Academy.',
         },
         {
           type: 'image',
@@ -775,7 +775,7 @@ export const timeline = [
     role: 'Trainer (Paruh Waktu / Kelas)',
     company: 'Ioda Academy',
     description:
-      'Menyusun kurikulum dan mengajar social media marketing bagi 25 peserta lintas usia bersama Yayasan Plan Indonesia.',
+      'Menyusun kurikulum dan mengajar social media marketing bagi total 50 siswa dari berbagai daerah dan latar belakang bersama Yayasan Plan Indonesia.',
     current: true,
   },
   {
